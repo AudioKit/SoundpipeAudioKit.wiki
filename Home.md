@@ -38,7 +38,6 @@
   - [Convolution](./Convolution):
     This module will perform partitioned convolution on an input signal using an
     ftable as an impulse response.
-    TOOD: This node needs to be tested
   - [CostelloReverb](./CostelloReverb):
     8 delay line stereo FDN reverb, with feedback matrix based upon physical
     modeling scattering junction of 8 lossless waveguides of equal characteristic impedance.
