@@ -52,6 +52,14 @@ Underlying AVAudioNode
 public var avAudioNode 
 ```
 
+### `waveformUpdateHandler`
+
+Callback when the wavetable is updated
+
+``` swift
+public var waveformUpdateHandler: ([Float]) -> Void 
+```
+
 ### `frequencyDef`
 
 Specification details for frequency
