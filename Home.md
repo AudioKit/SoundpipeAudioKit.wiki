@@ -1,5 +1,8 @@
 # Types
 
+  - [DryWetDualMixer](./DryWetDualMixer):
+    Mix between two signals, usually used for a dry signal and wet signal
+    Allows for independent control of dry and wet signal
   - [DryWetMixer](./DryWetMixer):
     Balanceable Mix between two signals, usually used for a dry signal and wet signal
   - [AmplitudeEnvelope](./AmplitudeEnvelope):
@@ -24,7 +27,7 @@
   - [BitCrusher](./BitCrusher):
     This will digitally degrade a signal.
   - [ChowningReverb](./ChowningReverb):
-    This is was built using the JC reverb implentation found in FAUST.
+    This is was built using the JC reverb implementation found in FAUST.
     According to the source code, the specifications for this implementation were
     found on an old SAIL DART backup tape.
   - [Clipper](./Clipper):

@@ -75,7 +75,7 @@ override open func stop()
 
 ### `doHandleTapBlock(buffer:at:)`
 
-Overide this method to handle Tap in derived class
+Override this method to handle Tap in derived class
 
 ``` swift
 override public func doHandleTapBlock(buffer: AVAudioPCMBuffer, at time: AVAudioTime) 

@@ -17,7 +17,7 @@ public class DryWetMixer: Node
 Initialize this dry wet mixer node
 
 ``` swift
-public init(_ input1: Node, _ input2: Node, balance: AUValue = balanceDef.defaultValue) 
+public init(_ input1: Node, _ input2: Node, balance: AUValue = 0.5) 
 ```
 
 #### Parameters
@@ -55,15 +55,7 @@ public var connections: [Node]
 Underlying AVAudioNode
 
 ``` swift
-public var avAudioNode 
-```
-
-### `balanceDef`
-
-Specification details for balance
-
-``` swift
-public static let balanceDef 
+public var avAudioNode: AVAudioNode 
 ```
 
 ### `balance`
@@ -71,5 +63,5 @@ public static let balanceDef
 Balance between input signals
 
 ``` swift
-@Parameter(balanceDef) public var balance: AUValue
+public var balance: AUValue 
 ```

@@ -31,7 +31,7 @@ public init(
   - input: Input node to process
   - centerFrequency: Center frequency.
   - attackDuration: Impulse response attack time (in seconds).
-  - decayDuration: Impulse reponse decay time (in seconds)
+  - decayDuration: Impulse response decay time (in seconds)
 
 ## Properties
 
@@ -93,7 +93,7 @@ public static let decayDurationDef
 
 ### `decayDuration`
 
-Impulse reponse decay time (in seconds)
+Impulse response decay time (in seconds)
 
 ``` swift
 @Parameter(decayDurationDef) public var decayDuration: AUValue

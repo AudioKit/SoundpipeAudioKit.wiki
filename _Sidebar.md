@@ -16,6 +16,7 @@
   - [CostelloReverb](./CostelloReverb)
   - [DCBlock](./DCBlock)
   - [Drip](./Drip)
+  - [DryWetDualMixer](./DryWetDualMixer)
   - [DryWetMixer](./DryWetMixer)
   - [DynamicOscillator](./DynamicOscillator)
   - [DynamicRangeCompressor](./DynamicRangeCompressor)
