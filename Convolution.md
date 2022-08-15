@@ -20,8 +20,7 @@ Initialize this convolution node
 ``` swift
 public init(_ input: Node,
                 impulseResponseFileURL: URL,
-                partitionLength: Int = 2_048
-    ) 
+                partitionLength: Int = 2048)
 ```
 
 #### Parameters
