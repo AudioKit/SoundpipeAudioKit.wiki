@@ -22,7 +22,7 @@ public init(
         wah: AUValue = wahDef.defaultValue,
         mix: AUValue = mixDef.defaultValue,
         amplitude: AUValue = amplitudeDef.defaultValue
-        ) 
+    ) 
 ```
 
 #### Parameters

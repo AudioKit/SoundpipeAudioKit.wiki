@@ -22,7 +22,7 @@ public init(
         _ input: Node,
         frequency: AUValue = frequencyDef.defaultValue,
         qualityFactor: AUValue = qualityFactorDef.defaultValue
-        ) 
+    ) 
 ```
 
 #### Parameters

@@ -20,7 +20,7 @@ Initialize this filter node
 public init(
         _ input: Node,
         halfPowerPoint: AUValue = halfPowerPointDef.defaultValue
-        ) 
+    ) 
 ```
 
 #### Parameters

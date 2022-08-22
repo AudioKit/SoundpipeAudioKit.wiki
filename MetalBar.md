@@ -25,8 +25,8 @@ public init(
         position: AUValue = positionDef.defaultValue,
         strikeVelocity: AUValue = strikeVelocityDef.defaultValue,
         strikeWidth: AUValue = strikeWidthDef.defaultValue,
-        stiffness: AUValue = 3,
-        highFrequencyDamping: AUValue = 0.001
+        stiffness _: AUValue = 3,
+        highFrequencyDamping _: AUValue = 0.001
     ) 
 ```
 

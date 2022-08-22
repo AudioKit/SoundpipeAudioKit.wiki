@@ -22,7 +22,7 @@ public init(
         time: AUValue = timeDef.defaultValue,
         feedback: AUValue = feedbackDef.defaultValue,
         maximumTime: AUValue = 5
-        ) 
+    ) 
 ```
 
 #### Parameters

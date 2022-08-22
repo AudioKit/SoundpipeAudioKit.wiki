@@ -22,7 +22,7 @@ public init(
         frequency: AUValue = frequencyDef.defaultValue,
         depth: AUValue = depthDef.defaultValue,
         waveform: Table = Table(.positiveSine)
-        ) 
+    ) 
 ```
 
 #### Parameters

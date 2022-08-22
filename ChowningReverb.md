@@ -26,7 +26,7 @@ Initialize this reverb node
 ``` swift
 public init(
         _ input: Node
-        ) 
+    ) 
 ```
 
 #### Parameters

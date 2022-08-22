@@ -21,7 +21,7 @@ Initialize this dry wet mixer node
 public init(_ input1: Node,
                 _ input2: Node,
                 dryAmount: AUValue = dryDef.defaultValue,
-                wetAmount: AUValue = wetDef.defaultValue) 
+                wetAmount: AUValue = wetDef.defaultValue)
 ```
 
 #### Parameters

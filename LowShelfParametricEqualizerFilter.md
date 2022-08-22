@@ -22,7 +22,7 @@ public init(
         cornerFrequency: AUValue = cornerFrequencyDef.defaultValue,
         gain: AUValue = gainDef.defaultValue,
         q: AUValue = qDef.defaultValue
-        ) 
+    ) 
 ```
 
 #### Parameters

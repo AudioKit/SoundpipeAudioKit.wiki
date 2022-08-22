@@ -21,7 +21,7 @@ public init(
         _ input: Node,
         bitDepth: AUValue = bitDepthDef.defaultValue,
         sampleRate: AUValue = sampleRateDef.defaultValue
-        ) 
+    ) 
 ```
 
 #### Parameters

@@ -25,7 +25,7 @@ public init(
         _ input: Node,
         reverbDuration: AUValue = reverbDurationDef.defaultValue,
         loopDuration: AUValue = 0.1
-        ) 
+    ) 
 ```
 
 #### Parameters

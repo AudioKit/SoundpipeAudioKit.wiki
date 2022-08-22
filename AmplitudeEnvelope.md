@@ -23,7 +23,7 @@ public init(
         decayDuration: AUValue = decayDurationDef.defaultValue,
         sustainLevel: AUValue = sustainLevelDef.defaultValue,
         releaseDuration: AUValue = releaseDurationDef.defaultValue
-        ) 
+    ) 
 ```
 
 #### Parameters

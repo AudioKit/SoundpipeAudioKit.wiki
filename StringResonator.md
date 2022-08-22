@@ -1,9 +1,9 @@
 # StringResonator
 
-AKStringResonator passes the input through a network composed of comb,
+StringResonator passes the input through a network composed of comb,
 low-pass and all-pass filters, similar to the one used in some versions of the
 Karplus-Strong algorithm, creating a string resonator effect. The fundamental frequency
-of the “string” is controlled by the fundamentalFrequency.  
+of the “string” is controlled by the fundamentalFrequency.
 This operation can be used to simulate sympathetic resonances to an input signal.
 
 ``` swift
@@ -25,7 +25,7 @@ public init(
         _ input: Node,
         fundamentalFrequency: AUValue = fundamentalFrequencyDef.defaultValue,
         feedback: AUValue = feedbackDef.defaultValue
-        ) 
+    ) 
 ```
 
 #### Parameters

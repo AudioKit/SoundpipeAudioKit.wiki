@@ -23,7 +23,7 @@ public init(
         resonance: AUValue = resonanceDef.defaultValue,
         distortion: AUValue = distortionDef.defaultValue,
         resonanceAsymmetry: AUValue = resonanceAsymmetryDef.defaultValue
-        ) 
+    ) 
 ```
 
 #### Parameters

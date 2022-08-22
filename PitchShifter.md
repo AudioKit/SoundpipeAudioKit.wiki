@@ -22,7 +22,7 @@ public init(
         shift: AUValue = shiftDef.defaultValue,
         windowSize: AUValue = windowSizeDef.defaultValue,
         crossfade: AUValue = crossfadeDef.defaultValue
-        ) 
+    ) 
 ```
 
 #### Parameters

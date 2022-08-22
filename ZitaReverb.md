@@ -29,7 +29,7 @@ public init(
         equalizerFrequency2: AUValue = equalizerFrequency2Def.defaultValue,
         equalizerLevel2: AUValue = equalizerLevel2Def.defaultValue,
         dryWetMix: AUValue = dryWetMixDef.defaultValue
-        ) 
+    ) 
 ```
 
 #### Parameters

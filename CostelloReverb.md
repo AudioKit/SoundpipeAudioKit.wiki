@@ -22,7 +22,7 @@ public init(
         _ input: Node,
         feedback: AUValue = feedbackDef.defaultValue,
         cutoffFrequency: AUValue = cutoffFrequencyDef.defaultValue
-        ) 
+    ) 
 ```
 
 #### Parameters

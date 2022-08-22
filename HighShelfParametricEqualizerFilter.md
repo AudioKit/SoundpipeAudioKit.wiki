@@ -22,7 +22,7 @@ public init(
         centerFrequency: AUValue = centerFrequencyDef.defaultValue,
         gain: AUValue = gainDef.defaultValue,
         q: AUValue = qDef.defaultValue
-        ) 
+    ) 
 ```
 
 #### Parameters

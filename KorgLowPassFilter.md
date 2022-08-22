@@ -22,7 +22,7 @@ public init(
         cutoffFrequency: AUValue = cutoffFrequencyDef.defaultValue,
         resonance: AUValue = resonanceDef.defaultValue,
         saturation: AUValue = saturationDef.defaultValue
-        ) 
+    ) 
 ```
 
 #### Parameters

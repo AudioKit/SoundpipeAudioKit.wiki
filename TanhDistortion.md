@@ -23,7 +23,7 @@ public init(
         postgain: AUValue = postgainDef.defaultValue,
         positiveShapeParameter: AUValue = positiveShapeParameterDef.defaultValue,
         negativeShapeParameter: AUValue = negativeShapeParameterDef.defaultValue
-        ) 
+    ) 
 ```
 
 #### Parameters

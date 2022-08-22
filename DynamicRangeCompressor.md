@@ -23,7 +23,7 @@ public init(
         threshold: AUValue = thresholdDef.defaultValue,
         attackDuration: AUValue = attackDurationDef.defaultValue,
         releaseDuration: AUValue = releaseDurationDef.defaultValue
-        ) 
+    ) 
 ```
 
 #### Parameters

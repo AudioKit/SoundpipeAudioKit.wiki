@@ -1,6 +1,6 @@
 # DCBlock
 
-Implements the DC blocking filter Y\[i\] = X\[i\] - X\[i-1\] + (igain \* Y\[i-1\])  
+Implements the DC blocking filter Y\[i\] = X\[i\] - X\[i-1\] + (igain \* Y\[i-1\])
 Based on work by Perry Cook.
 
 ``` swift
@@ -20,7 +20,7 @@ Initialize this filter node
 ``` swift
 public init(
         _ input: Node
-        ) 
+    ) 
 ```
 
 #### Parameters

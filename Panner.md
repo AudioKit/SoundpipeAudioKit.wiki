@@ -20,7 +20,7 @@ Initialize this panner node
 public init(
         _ input: Node,
         pan: AUValue = panDef.defaultValue
-        ) 
+    ) 
 ```
 
 #### Parameters

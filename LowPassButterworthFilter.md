@@ -21,7 +21,7 @@ Initialize this filter node
 public init(
         _ input: Node,
         cutoffFrequency: AUValue = cutoffFrequencyDef.defaultValue
-        ) 
+    ) 
 ```
 
 #### Parameters

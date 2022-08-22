@@ -21,7 +21,7 @@ public init(
         _ input: Node,
         frequency: AUValue = frequencyDef.defaultValue,
         bandwidth: AUValue = bandwidthDef.defaultValue
-        ) 
+    ) 
 ```
 
 #### Parameters

@@ -45,7 +45,7 @@
     8 delay line stereo FDN reverb, with feedback matrix based upon physical
     modeling scattering junction of 8 lossless waveguides of equal characteristic impedance.
   - [DCBlock](./DCBlock):
-    Implements the DC blocking filter Y\[i\] = X\[i\] - X\[i-1\] + (igain \* Y\[i-1\])  
+    Implements the DC blocking filter Y\[i\] = X\[i\] - X\[i-1\] + (igain \* Y\[i-1\])
     Based on work by Perry Cook.
   - [DynamicRangeCompressor](./DynamicRangeCompressor):
     Dynamic range compressor from Faust
@@ -95,10 +95,10 @@
   - [RolandTB303Filter](./RolandTB303Filter):
     Emulation of the Roland TB-303 filter
   - [StringResonator](./StringResonator):
-    AKStringResonator passes the input through a network composed of comb,
+    StringResonator passes the input through a network composed of comb,
     low-pass and all-pass filters, similar to the one used in some versions of the
     Karplus-Strong algorithm, creating a string resonator effect. The fundamental frequency
-    of the “string” is controlled by the fundamentalFrequency.  
+    of the “string” is controlled by the fundamentalFrequency.
     This operation can be used to simulate sympathetic resonances to an input signal.
   - [TanhDistortion](./TanhDistortion):
     Distortion using a modified hyperbolic tangent function.
@@ -116,9 +116,6 @@
     8 FDN stereo zitareverb algorithm, imported from Faust.
   - [BrownianNoise](./BrownianNoise):
     Brownian noise generator
-  - [Drip](./Drip):
-    Physical model of the sound of dripping water.
-    When triggered, it will produce a droplet of water.
   - [DynamicOscillator](./DynamicOscillator):
     Reads from the table sequentially and repeatedly at given frequency.
     Linear interpolation is applied for table look up from internal phase values.

@@ -23,7 +23,7 @@ public init(
         centerFrequency: AUValue = centerFrequencyDef.defaultValue,
         attackDuration: AUValue = attackDurationDef.defaultValue,
         decayDuration: AUValue = decayDurationDef.defaultValue
-        ) 
+    ) 
 ```
 
 #### Parameters

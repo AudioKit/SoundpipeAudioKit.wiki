@@ -22,7 +22,7 @@ public init(
         _ input: Node,
         centerFrequency: AUValue = centerFrequencyDef.defaultValue,
         bandwidth: AUValue = bandwidthDef.defaultValue
-        ) 
+    ) 
 ```
 
 #### Parameters

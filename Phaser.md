@@ -28,7 +28,7 @@ public init(
         feedback: AUValue = feedbackDef.defaultValue,
         inverted: AUValue = invertedDef.defaultValue,
         lfoBPM: AUValue = lfoBPMDef.defaultValue
-        ) 
+    ) 
 ```
 
 #### Parameters

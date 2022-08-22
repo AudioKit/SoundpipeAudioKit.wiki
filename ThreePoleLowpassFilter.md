@@ -22,7 +22,7 @@ public init(
         distortion: AUValue = distortionDef.defaultValue,
         cutoffFrequency: AUValue = cutoffFrequencyDef.defaultValue,
         resonance: AUValue = resonanceDef.defaultValue
-        ) 
+    ) 
 ```
 
 #### Parameters

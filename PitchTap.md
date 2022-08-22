@@ -28,7 +28,7 @@ public typealias Handler = ([Float], [Float]) -> Void
 Initialize the pitch tap
 
 ``` swift
-public init(_ input: Node, bufferSize: UInt32 = 4_096, handler: @escaping Handler) 
+public init(_ input: Node, bufferSize: UInt32 = 4096, handler: @escaping Handler) 
 ```
 
 #### Parameters
@@ -78,7 +78,7 @@ override open func stop()
 Override this method to handle Tap in derived class
 
 ``` swift
-override public func doHandleTapBlock(buffer: AVAudioPCMBuffer, at time: AVAudioTime) 
+override public func doHandleTapBlock(buffer: AVAudioPCMBuffer, at _: AVAudioTime) 
 ```
 
 #### Parameters

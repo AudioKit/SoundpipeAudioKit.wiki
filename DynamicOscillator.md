@@ -23,7 +23,8 @@ public init(
         frequency: AUValue = frequencyDef.defaultValue,
         amplitude: AUValue = amplitudeDef.defaultValue,
         detuningOffset: AUValue = detuningOffsetDef.defaultValue,
-        detuningMultiplier: AUValue = detuningMultiplierDef.defaultValue)
+        detuningMultiplier: AUValue = detuningMultiplierDef.defaultValue
+    ) 
 ```
 
 #### Parameters

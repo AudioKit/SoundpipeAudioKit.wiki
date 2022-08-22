@@ -26,7 +26,7 @@ public init(
         centerFrequency: AUValue = centerFrequencyDef.defaultValue,
         bandwidth: AUValue = bandwidthDef.defaultValue,
         gain: AUValue = gainDef.defaultValue
-        ) 
+    ) 
 ```
 
 #### Parameters

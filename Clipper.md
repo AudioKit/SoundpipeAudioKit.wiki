@@ -20,7 +20,7 @@ Initialize this clipper node
 public init(
         _ input: Node,
         limit: AUValue = limitDef.defaultValue
-        ) 
+    ) 
 ```
 
 #### Parameters

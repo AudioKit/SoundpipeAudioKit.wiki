@@ -20,7 +20,7 @@ Initialize this pluck node
 public init(
         frequency: AUValue = frequencyDef.defaultValue,
         amplitude: AUValue = amplitudeDef.defaultValue,
-        lowestFrequency: AUValue = 110
+        lowestFrequency _: AUValue = 110
     ) 
 ```
 
